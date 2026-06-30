@@ -1,0 +1,25 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Database and uploaded media files
+backend/db.sqlite3
+backend/media/
+backend/.env
+
+# Virtual Environment
+backend/venv/
+venv/
+
+# Node modules & build artifacts
+frontend/node_modules/
+frontend/dist/
+node_modules/
+
+# Local IDE / OS files
+.vscode/
+.idea/
+.gemini/
+.DS_Store
+Thumbs.db
